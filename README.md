@@ -5,8 +5,9 @@
 
 ## تحميل التطبيق (النسخة الحالية: v29)
 يمكنك تحميل ملف التثبيت المباشر (APK) من هنا:
-https://github.com/bestis1/BAC-Dz/raw/refs/heads/main/Bac%20Dz%20v29.apk
 
+[[[https://github.com/bestis1/BAC-Dz/raw/refs/heads/main/Bac%20Dz%20v29.apk
+](https://github.com/bestis1/BAC-Dz/releases/download/V30/BAC.DZ.V30.apk)
 ## طريقة التثبيت على هاتف أندرويد
 اضغط على رابط التحميل أعلاه وانتظر حتى يكتمل تنزيل ملف Bac Dz v29.apk.
 افتح الملف من قائمة التنزيلات في هاتفك.
